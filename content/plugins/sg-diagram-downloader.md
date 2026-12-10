@@ -6,7 +6,7 @@ plugin_type: "client"
 client: "Kirchhoff Surveyors"
 client_url: "https://www.kirchhoffsurveyors.co.za/"
 region: "South Africa"
-downloads: "202,174+"
+downloads: "202,359+"
 version: "3.4"
 rating: "0.00"
 votes: 0
