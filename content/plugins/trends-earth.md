@@ -5,7 +5,7 @@ thumbnail: "/img/plugins/trends-earth.png"
 plugin_type: "client"
 client: "Conservation International"
 client_url: "https://www.conservation.org/"
-downloads: "205,275+"
+downloads: "205,550+"
 version: "2.2.2"
 rating: "0.00"
 votes: 0
