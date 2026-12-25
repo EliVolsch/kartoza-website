@@ -6,7 +6,7 @@ plugin_type: "client"
 client: "Planet Inc"
 client_url: "https://www.planet.com/"
 client_note: "Kartoza provides maintenance"
-downloads: "205,963+"
+downloads: "206,097+"
 version: "2.3.6"
 rating: "0.00"
 votes: 0
