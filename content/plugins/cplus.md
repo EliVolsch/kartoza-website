@@ -5,7 +5,7 @@ thumbnail: "/img/plugins/cplus.png"
 plugin_type: "client"
 client: "Conservation International"
 client_url: "https://www.conservation.org/"
-downloads: "206,391+"
+downloads: "206,491+"
 version: "1.1.26"
 rating: "0.00"
 votes: 0
